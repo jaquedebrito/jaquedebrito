@@ -81,7 +81,6 @@ My journey started with a Bachelor's degree in Computer Science (2019-2023), whe
 
 ### 🤖 AI & Machine Learning
 - **[Atividades_TrilhaParaElas_FaseMentoria](https://github.com/jaquedebrito/Atividades_TrilhaParaElas_FaseMentoria)** - AI mentorship program activities with Jupyter Notebooks
-- **[demo-rasa](https://github.com/jaquedebrito/demo-rasa)** - Conversational AI learning project using Rasa framework
 
 ### 💼 Software Development
 - **[Devsuperior-bootcamp-SDS3](https://github.com/jaquedebrito/Devsuperior-bootcamp-SDS3)** - Full-stack development bootcamp projects
@@ -329,7 +328,6 @@ Minha jornada começou com o Bacharelado em Ciência da Computação (2019-2023)
 
 ### 🤖 IA e Machine Learning
 - **[Atividades_TrilhaParaElas_FaseMentoria](https://github.com/jaquedebrito/Atividades_TrilhaParaElas_FaseMentoria)** - Atividades do programa de mentoria em IA com Jupyter Notebooks
-- **[demo-rasa](https://github.com/jaquedebrito/demo-rasa)** - Projeto de aprendizado de IA conversacional usando framework Rasa
 
 ### 💼 Desenvolvimento de Software
 - **[Devsuperior-bootcamp-SDS3](https://github.com/jaquedebrito/Devsuperior-bootcamp-SDS3)** - Projetos de bootcamp de desenvolvimento full-stack
