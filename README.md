@@ -37,11 +37,11 @@
 
 I'm a Computer Scientist passionate about **Microelectronics and Artificial Intelligence**. Currently working as a **Verification Designer at HCLTech** since June 2025, I'm exploring how to combine hardware verification with AI technologies.
 
-My journey started with a Bachelor's degree in Computer Science (2019-2023), where my final thesis focused on **process automation and AI applications**. After graduation, I was approved for the **CI Inovador** residency program (Oct 2024 - Apr 2025), where I discovered my passion for microelectronics and learned how to integrate my computer science background with hardware design and verification. Completing CI Inovador enabled my enrollment in the postgraduate program in Microelectronics at UFSM (Oct 2024 - Jul 2026), which I'm currently pursuing with a focus on developing a scientific article based on the knowledge acquired during CI Inovador.
+My journey started with a Bachelor's degree in Computer Science (2019-2023), where my final thesis focused on **process automation and AI applications**. After graduation, I was approved for the **CI Inovador** residency program (Oct 2024 - Apr 2025), where I discovered my passion for microelectronics and learned how to integrate my computer science background with hardware design and verification. Completing CI Inovador enabled my enrollment in the postgraduate program in Microelectronics at UFSM (since Oct 2024), which I'm currently completing. My final scientific article, based on the knowledge acquired during CI Inovador, starts in January 2027. Today my main focus is **Artificial Intelligence**, especially how AI can support hardware verification.
 
 **🎓 Education:**
 - **B.S. in Computer Science (UNIPESU)** - 2019-2023, Thesis on Process Automation and AI
-- **Postgraduate in Microelectronics (UFSM)** - Oct 2024 - Jul 2026 (in progress)
+- **Postgraduate in Microelectronics (UFSM)** - Oct 2024 - present (in progress)
 - **CI Inovador Residency Program (SOFTEX)** - Oct 2024 - Apr 2025 (completed)
 - **Technical Degree in Management Processes (UNIBRA)** - 2013-2015
 - **IT Technical Support (UNINASSAU)** - 2014-2015
@@ -61,11 +61,10 @@ My journey started with a Bachelor's degree in Computer Science (2019-2023), whe
 
 ## 🔭 Current Focus
 
+- 🤖 **Artificial Intelligence** - My main focus: studying AI and how it can support hardware design and verification
 - 🔌 **Hardware Verification** - Working with UVM testbenches and SystemVerilog verification methodologies at HCLTech (since Jun 2025)
-- 🤖 **AI Learning** - Studying machine learning fundamentals and exploring applications in hardware (Llama, Mistral models)
-- 📚 **Academic Development** - Completing postgraduate in Microelectronics at UFSM (Oct 2024 - Jul 2026), developing scientific article
-- 🎓 **Graduate Studies** - Applying for Master's programs to deepen knowledge in AI and hardware integration
-- ⚙️ **Personal Projects** - Building small automation and AI projects to strengthen practical skills
+- 📚 **Academic Development** - Completing my postgraduate in Microelectronics at UFSM; final scientific article starting in January 2027
+- ⚙️ **Personal Projects** - Building automation and creative coding projects (Python, Blender) to strengthen practical skills
 
 ---
 
@@ -195,7 +194,7 @@ My journey started with a Bachelor's degree in Computer Science (2019-2023), whe
 - Python libraries (TensorFlow, PyTorch basics)
 - Data analysis with Pandas, NumPy
 - Jupyter Notebooks
-- Learning about LLMs (Llama, Mistral)
+- Learning about Large Language Models (LLMs)
 - Exploring AI applications in hardware
 
 </td>
@@ -286,11 +285,11 @@ I'm always interested in:
 
 Sou Cientista da Computação apaixonada por **Microeletrônica e Inteligência Artificial**. Atualmente trabalho como **Designer de Verificação na HCLTech** desde junho de 2025, explorando como combinar verificação de hardware com tecnologias de IA.
 
-Minha jornada começou com o Bacharelado em Ciência da Computação (2019-2023), onde meu trabalho de conclusão focou em **automação de processos e aplicações de IA**. Após a graduação, fui aprovada para o programa de residência **CI Inovador** (out 2024 - abr 2025), onde descobri minha paixão por microeletrônica e aprendi a integrar minha formação em ciência da computação com design e verificação de hardware. A conclusão do CI Inovador possibilitou meu ingresso na pós-graduação em Microeletrônica na UFSM (out 2024 - jul 2026), que estou cursando atualmente com foco no desenvolvimento de um artigo científico baseado nos conhecimentos adquiridos no CI Inovador.
+Minha jornada começou com o Bacharelado em Ciência da Computação (2019-2023), onde meu trabalho de conclusão focou em **automação de processos e aplicações de IA**. Após a graduação, fui aprovada para o programa de residência **CI Inovador** (out 2024 - abr 2025), onde descobri minha paixão por microeletrônica e aprendi a integrar minha formação em ciência da computação com design e verificação de hardware. A conclusão do CI Inovador possibilitou meu ingresso na pós-graduação em Microeletrônica na UFSM (desde out 2024), que estou concluindo. Meu artigo científico final, baseado nos conhecimentos adquiridos no CI Inovador, começa em janeiro de 2027. Hoje meu foco principal é **Inteligência Artificial**, especialmente como a IA pode apoiar a verificação de hardware.
 
 **🎓 Formação:**
 - **Bacharelado em Ciência da Computação (UNIPESU)** - 2019-2023, TCC sobre Automação de Processos e IA
-- **Pós-graduação em Microeletrônica (UFSM)** - out 2024 - jul 2026 (cursando)
+- **Pós-graduação em Microeletrônica (UFSM)** - out 2024 - presente (cursando)
 - **Residência CI Inovador (SOFTEX)** - out 2024 - abr 2025 (concluído)
 - **Tecnólogo em Processos Gerenciais (UNIBRA)** - 2013-2015
 - **Técnico em Suporte em Informática (UNINASSAU)** - 2014-2015
@@ -310,11 +309,10 @@ Minha jornada começou com o Bacharelado em Ciência da Computação (2019-2023)
 
 ## 🔭 Foco Atual
 
+- 🤖 **Inteligência Artificial** - Meu foco principal: estudar IA e como ela pode apoiar o design e a verificação de hardware
 - 🔌 **Verificação de Hardware** - Trabalhando com testbenches UVM e metodologias de verificação em SystemVerilog na HCLTech (desde jun 2025)
-- 🤖 **Aprendizado em IA** - Estudando fundamentos de machine learning e explorando aplicações em hardware (modelos Llama, Mistral)
-- 📚 **Desenvolvimento Acadêmico** - Concluindo pós-graduação em Microeletrônica na UFSM (out 2024 - jul 2026), desenvolvendo artigo científico
-- 🎓 **Estudos de Mestrado** - Aplicando para programas de Mestrado para aprofundar conhecimento em IA e integração com hardware
-- ⚙️ **Projetos Pessoais** - Desenvolvendo pequenos projetos de automação e IA para fortalecer habilidades práticas
+- 📚 **Desenvolvimento Acadêmico** - Concluindo a pós-graduação em Microeletrônica na UFSM; artigo científico final começando em janeiro de 2027
+- ⚙️ **Projetos Pessoais** - Desenvolvendo projetos de automação e programação criativa (Python, Blender) para fortalecer habilidades práticas
 
 ---
 
@@ -444,7 +442,7 @@ Minha jornada começou com o Bacharelado em Ciência da Computação (2019-2023)
 - Bibliotecas Python (TensorFlow, PyTorch básico)
 - Análise de dados com Pandas, NumPy
 - Jupyter Notebooks
-- Aprendendo sobre LLMs (Llama, Mistral)
+- Aprendendo sobre Modelos de Linguagem (LLMs)
 - Explorando aplicações de IA em hardware
 
 </td>
